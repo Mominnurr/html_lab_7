@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="students.xsl"?>
+<!DOCTYPE class SYSTEM "students.dtd">
+<class name="CSIT248">
+    <student roll="r1">
+        <name>Mominjon</name>
+        <city>Tashkent</city>
+        <marks>85</marks>
+        <email>mominjon@example.com</email>
+    </student>
+    <student roll="r2">
+        <name>smth</name>
+        <city>Samarqand</city>
+        <marks>70</marks>
+    </student>
+    <student roll="r3">
+        <name>smth_02</name>
+        <city>Tashkent</city>
+        <marks>80</marks>
+    </student>
+    <student roll="r4">
+        <name>smth_03</name>
+        <city>Namangan</city>
+        <marks>81</marks>
+    </student>
+    <student roll="r5">
+        <name>smth_04</name>
+        <city>Tashkent</city>
+        <marks>10</marks>
+    </student>
+    <student roll="r6">
+        <name>YourName</name>
+        <city>Tashkent</city>
+        <marks>75</marks>
+</student>
+</class>
