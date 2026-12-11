@@ -1,0 +1,17 @@
+
+student {
+    display: block;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+name {
+    display: inline;
+    font-weight: bold;
+}
+
+marks {
+    display: inline;
+    color: crimson;
+}
