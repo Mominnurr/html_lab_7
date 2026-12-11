@@ -1,0 +1,10 @@
+<student roll="r1" name="Asha" city="Tashkent" marks="85">
+    <email>asha@amity.uz</email>
+    <email>asha@gmail.com</email>
+    <rule>marks &lt; 40 &amp; city = &quot;Bukhara&quot;</rule>
+    <rule><![CDATA[marks < 40 & city = "Bukhara"]]></rule>
+</student>
+
+
+
+ 
